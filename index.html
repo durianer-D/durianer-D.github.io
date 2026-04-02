@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chuanghao Ding - Personal Homepage</title>
+  <style>
+    /* 全局样式 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: #1a1a1a;
+      color: #e0e0e0;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* 侧边栏（深色） */
+    .sidebar {
+      width: 280px;
+      background-color: #242424;
+      padding: 2rem 1.5rem;
+      border-right: 1px solid #333;
+      position: fixed;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .author__avatar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+      display: block;
+      border: 3px solid #444;
+    }
+
+    .author__name {
+      font-size: 1.5rem;
+      text-align: center;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .author__bio {
+      text-align: center;
+      color: #999;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .sidebar__nav {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    .sidebar__nav li {
+      margin: 0.8rem 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .sidebar__nav li i {
+      margin-right: 0.8rem;
+      color: #666;
+      width: 20px;
+    }
+
+    .sidebar__nav li a {
+      color: #e0e0e0;
+      text-decoration: none;
+    }
+
+    .sidebar__nav li a:hover {
+      color: #4a9eff;
+    }
+
+    /* 主内容区 */
+    .main {
+      margin-left: 280px;
+      padding: 3rem 5rem;
+      flex: 1;
+    }
+
+    .main h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #fff;
+    }
+
+    .main p {
+      line-height: 1.8;
+      margin-bottom: 2rem;
+      color: #ccc;
+    }
+
+    .main h2 {
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem;
+      color: #fff;
+      border-bottom: 1px solid #333;
+      padding-bottom: 0.5rem;
+    }
+
+    /* 响应式适配 */
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid #333;
+      }
+      .main {
+        margin-left: 0;
+        padding: 2rem;
+      }
+    }
+  </style>
+  <!-- 引入图标库 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- 侧边栏 -->
+  <div class="sidebar">
+    <div class="author__avatar">
+      <img src="assets/images/avatar.jpg" alt="Chuanghao Ding">
+    </div>
+    <div class="author__content">
+      <h1 class="author__name">Chuanghao Ding</h1>
+      <div class="author__bio">
+        Ph.D. student, Nanjing University<br>
+        Supervisor: Prof. Cam-Tu Nguyen
+      </div>
+    </div>
+    <ul class="sidebar__nav">
+      <li><i class="fas fa-map-marker-alt"></i> Nanjing, China</li>
+      <li><i class="fas fa-university"></i> Nanjing University</li>
+      <li><i class="fas fa-envelope"></i> <a href="mailto:ch777.ding@smail.nju.edu.cn">ch777.ding@smail.nju.edu.cn</a></li>
+    </ul>
+    <ul class="sidebar__nav">
+      <li><a href="https://scholar.google.com/citations?user=1rYvBtEAAAAJ&hl=en"><i class="ai ai-google-scholar"></i> Google Scholar</a></li>
+      <li><a href="https://github.com/durianer-D"><i class="fab fa-github"></i> GitHub</a></li>
+    </ul>
+  </div>
+
+  <!-- 主内容区 -->
+  <div class="main">
+    <h1>Greetings! I'm Chuanghao Ding (丁创豪).</h1>
+    <p>
+      I'm a third year Ph.D. student in Nanjing University, supervised by Prof. Cam-Tu Nguyen.
+      <br><br>
+      Prior to that, I received my M.S. degree in College of Computer Science and Technology, Jilin University.
+    </p>
+
+    <h2>What's new:</h2>
+    <p>
+      [02/2026] One paper accepted to ACL 2025.<br>
+      [02/2026] One paper accepted to EMNLP 2024.<br>
+      [12/2023] One paper accepted to IJCAI 2023.<br>
+      [12/2023] One paper accepted to IJCAI 2022.
+    </p>
+  </div>
+</body>
+</html>
